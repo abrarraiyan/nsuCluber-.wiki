@@ -2,6 +2,7 @@
 There will two types of requirements in our project and they are:
 1.	Functional requirements.
 2.	Non-Functionals requirements.
+
 **3.1 Functional Requirements**
 System features:
 Features of admin:
